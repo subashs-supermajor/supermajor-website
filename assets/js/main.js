@@ -1228,7 +1228,7 @@
       }
 
       var servicePages = {
-        '1': 'services/3d-product-visualization',
+        '1': 'services/3d-product-rendering',
         '2': 'services/product-animation',
         '3': 'services/ar-vr-experiences',
         '4': 'services/website-design',

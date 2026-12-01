@@ -152,6 +152,15 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 document.addEventListener('DOMContentLoaded', function () {
+  var faqItems = [].slice.call(document.querySelectorAll('#faq details'));
+  faqItems.forEach(function (d) {
+    d.querySelector('summary').addEventListener('click', function () {
+      if (!d.open) faqItems.forEach(function (o) { if (o !== d) o.removeAttribute('open'); });
+    });
+  });
+});
+
+document.addEventListener('DOMContentLoaded', function () {
       var form = document.getElementById('film-form');
       if (!form) return;
       var status = document.getElementById('film-form-status');

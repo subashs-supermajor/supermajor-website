@@ -77,84 +77,31 @@
     sync();
   }
 
-  // Interactive FAQ: smooth auto-collapse accordion for already present UI
+  // FAQ: one answer open at a time. The answer shows and hides natively; the icon and row
+  // highlight transition off the single [open] attribute, so they always move in sync.
   var faqDetails = all('#faq details');
-  if (faqDetails.length) {
-    faqDetails.forEach(function (detail) {
-      var summary = detail.querySelector('summary');
-      var content = detail.querySelector('p');
-      if (!summary || !content) return;
-
-      summary.addEventListener('click', function (e) {
-        if (reduce) {
-          if (!detail.open) {
-            faqDetails.forEach(function (other) {
-              if (other !== detail && other.open) other.removeAttribute('open');
-            });
-          }
-          return;
-        }
-
-        e.preventDefault();
-
-        // If clicking on an open detail, smoothly close it
-        if (detail.open) {
-          content.style.maxHeight = content.scrollHeight + 'px';
-          content.style.opacity = '1';
-          requestAnimationFrame(function () {
-            content.style.transition = 'max-height 0.28s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease';
-            content.style.maxHeight = '0px';
-            content.style.opacity = '0';
-          });
-          setTimeout(function () {
-            detail.removeAttribute('open');
-            content.style.maxHeight = '';
-            content.style.opacity = '';
-            content.style.transition = '';
-          }, 280);
-          return;
-        }
-
-        // Close any other open details smoothly
-        faqDetails.forEach(function (other) {
-          if (other !== detail && other.open) {
-            var otherP = other.querySelector('p');
-            if (otherP) {
-              otherP.style.maxHeight = otherP.scrollHeight + 'px';
-              otherP.style.opacity = '1';
-              requestAnimationFrame(function () {
-                otherP.style.transition = 'max-height 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease';
-                otherP.style.maxHeight = '0px';
-                otherP.style.opacity = '0';
-              });
-              setTimeout(function () {
-                other.removeAttribute('open');
-                otherP.style.maxHeight = '';
-                otherP.style.opacity = '';
-                otherP.style.transition = '';
-              }, 250);
-            } else {
-              other.removeAttribute('open');
-            }
-          }
-        });
-
-        // Open this detail with smooth animation
-        detail.setAttribute('open', '');
-        var targetHeight = content.scrollHeight;
-        content.style.maxHeight = '0px';
-        content.style.opacity = '0';
-        requestAnimationFrame(function () {
-          content.style.transition = 'max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease';
-          content.style.maxHeight = targetHeight + 'px';
-          content.style.opacity = '1';
-        });
-        setTimeout(function () {
-          content.style.maxHeight = '';
-          content.style.opacity = '';
-          content.style.transition = '';
-        }, 350);
-      });
+  faqDetails.forEach(function (d) {
+    var summary = d.querySelector('summary');
+    if (!summary) return;
+    summary.addEventListener('click', function () {
+      if (!d.open) faqDetails.forEach(function (o) { if (o !== d) o.removeAttribute('open'); });
     });
+  });
+
+  // FAQ scroll reveal: each item slides up into view as the section is scrolled to
+  if (reduce) {
+    faqDetails.forEach(function (d) { d.classList.add('faq-in'); });
+  } else if ('IntersectionObserver' in window) {
+    var faqRevealIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var i = faqDetails.indexOf(e.target);
+        setTimeout(function () { e.target.classList.add('faq-in'); }, i * 70);
+        faqRevealIO.unobserve(e.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+    faqDetails.forEach(function (d) { faqRevealIO.observe(d); });
+  } else {
+    faqDetails.forEach(function (d) { d.classList.add('faq-in'); });
   }
 })();
