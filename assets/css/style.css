@@ -3735,7 +3735,8 @@ body {
     }
 
     /* Placeholder colour for the required "What you have" select */
-    #film-form select:invalid {
+    #film-form select:invalid,
+    #render-form select:invalid {
       color: rgba(255, 255, 255, .4);
     }
 
@@ -3744,11 +3745,13 @@ body {
     }
 
     /* Form dropdown select options styling on dark theme */
-    #film-form select {
+    #film-form select,
+    #render-form select {
       color-scheme: dark;
     }
 
-    #film-form select option {
+    #film-form select option,
+    #render-form select option {
       background-color: #151210;
       color: #ffffff;
     }
@@ -4235,7 +4238,8 @@ body {
     }
 
     /* Placeholder text dimmed like 3d-product-visualization.html, on optional dropdowns too */
-    #film-form select:has(option[value=""]:checked) {
+    #film-form select:has(option[value=""]:checked),
+    #render-form select:has(option[value=""]:checked) {
       color: rgba(255, 255, 255, .4);
     }
 
