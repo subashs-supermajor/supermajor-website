@@ -95,6 +95,7 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
   <!-- Core design system -->
   <link rel="stylesheet" href="assets/css/tailwind.min.css?v=24">
   <link rel="stylesheet" href="assets/css/style.min.css?v=92">
+  <link rel="stylesheet" href="assets/css/page-services.css?v=7">
 
   <link rel="preconnect" href="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev">
   <link rel="preload" as="image" href="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/cover-banner.webp" fetchpriority="high">
@@ -121,52 +122,47 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
 
   <main id="main">
 
+    
     <!-- ================= 01 HERO ================= -->
-      <section id="service-hero"
+    <section id="service-hero"
       class="relative flex min-h-[55vh] items-center overflow-hidden bg-[#151210] lg:min-h-[58vh]">
-      <div class="absolute inset-y-0 right-0 w-full lg:w-[64%]">
+      <div class="absolute inset-0">
         <video class="h-full w-full object-cover opacity-80" muted="" loop="" playsinline="" preload="none" data-hero-video=""
           poster="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/cover-banner.webp" aria-hidden="true">
           <source src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/videos/cover-banner.webm" type="video/webm">
         </video>
       </div>
-      <div class="absolute inset-0 bg-[#151210]/45"></div>
-      <div class="absolute inset-0" style="background:linear-gradient(to right, rgba(21,18,16,0.92), rgba(21,18,16,0.25) 72%);"></div>
+      <div class="absolute inset-0 bg-[#151210]/40"></div>
+      <div class="absolute inset-0" style="background:linear-gradient(to right, rgba(21,18,16,0.88) 0%, rgba(21,18,16,0.58) 52%, rgba(21,18,16,0.25) 100%);"></div>
 
       <div class="relative z-10 mx-auto w-full max-w-[80rem] px-6 pb-10 pt-20 sm:pb-12 sm:pt-24 md:px-8 lg:pb-14 lg:pt-28">
-        <div class="max-w-[76rem]" data-reveal-group="">
-          <p data-reveal="" class="mb-3 flex items-center gap-2 text-xs font-semibold uppercase text-[#C93708] sm:mb-4"
-            style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.18em;">
-            <span aria-hidden="true" class="text-[#C93708]">●</span>
-            PRODUCT VISUALIZATION STUDIO
-          </p>
-
+        <div class="max-w-[38rem]" data-reveal-group="">
           <h1 data-reveal="" class="svc-hero-h1 text-white"
-            style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;letter-spacing:-0.04em;">
-            <span class="block sm:whitespace-nowrap">3D Product <br class="sm:hidden">Visualization.</span>
-            <span class="block text-white">One Source Model.</span>
-            <span class="block text-white">Every Deliverable.</span>
+            style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;letter-spacing:-0.035em;">
+            3D Product Visualization. <br> One Source Model. Every Deliverable.
           </h1>
 
-          <p data-reveal="" class="mt-5 max-w-[48rem] text-sm font-normal leading-6 text-white sm:mt-6 md:text-base md:leading-7">
-          A product CGI studio for brands that sell hardware. Render, film, web viewer and AR all come from one model.
-          Built once. Built right.
+          <p data-reveal="" class="mt-5 max-w-[34rem] text-sm font-normal leading-6 text-white/85 sm:mt-6 md:text-[0.9375rem] md:leading-7">
+            A product CGI studio for brands that sell hardware. Render, film, web viewer and AR all come from one model. Built once. Built right.
           </p>
 
-          <div data-reveal="" class="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-           <a href="./#contact" data-track="hero_cta_click" data-track-label="Send a Brief"
-              class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#C93708] px-7 py-3 text-sm font-semibold text-white outline-none transition hover:bg-brandLight focus-visible:ring-2 focus-visible:ring-[#C93708] focus-visible:ring-offset-2 focus-visible:ring-offset-[#110E0C]">
-              Send a Brief
-              <iconify-icon icon="solar:arrow-right-up-linear" aria-hidden="true" style="font-size:1rem;"></iconify-icon>
+
+          <div data-reveal=""
+            class="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+            <a href="#contact" data-magnetic="" data-track="hero_cta_click" data-track-label="Send a brief"
+              class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#C93708] px-7 py-3 text-sm font-semibold text-white outline-none transition focus-visible:ring-2 focus-visible:ring-[#C93708] focus-visible:ring-offset-2 focus-visible:ring-offset-[#151210]">
+              Send a brief
+              <iconify-icon icon="solar:arrow-right-up-linear" stroke-width="1.5"
+                style="font-size:1rem;"></iconify-icon>
             </a>
             <a href="https://calendly.com/supermajor/15min" target="_blank" rel="noopener noreferrer" data-track="hero_cta_click" data-track-label="Book a Call"
               class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-white/40 px-7 py-3 text-sm font-semibold text-white outline-none transition hover:border-white hover:bg-white hover:text-[#151210] focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#151210]">
               Book a Call
               <iconify-icon icon="solar:calendar-linear" aria-hidden="true" style="font-size:1rem;"></iconify-icon>
             </a>
-            <a href="#pipeline" data-track="hero_cta_click" data-track-label="See how one model ships"
-              class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-white/40 px-7 py-3 text-sm font-semibold text-white outline-none transition hover:border-white hover:bg-white hover:text-[#151210] focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#110E0C]">
-              See how one model ships
+            <a href="#deliverables" data-track="hero_cta_click" data-track-label="See what we render"
+              class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-white/40 px-7 py-3 text-sm font-semibold text-white outline-none transition hover:border-white hover:bg-white hover:text-[#151210] focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#151210]">
+              See what we render
               <iconify-icon icon="solar:arrow-down-linear" aria-hidden="true" style="font-size:1rem;"></iconify-icon>
             </a>
           </div>
@@ -174,178 +170,178 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
       </div>
     </section>
 
-    <!-- ================= 02 SERVICES (sticky media + scrolling list) ================= -->
-    <section id="services-list" data-nav-theme="light" class="bg-cream py-20 text-ink md:py-32 lg:py-36" aria-labelledby="services-title">
+    <!-- ================= 02 SERVICES OVERVIEW (3-column editorial grid) ================= -->
+    <section id="services-overview" data-nav-theme="light" class="bg-cream py-20 text-ink md:py-28 lg:py-32" aria-labelledby="overview-title">
       <div class="mx-auto max-w-[80rem] px-6 md:px-8">
-        <div class="flex flex-col justify-between gap-6 pb-10 lg:flex-row lg:items-start">
-          <div class="max-w-3xl">
-            <p class="text-xs font-semibold uppercase text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.18em;">Seven services, one model</p>
-            <h2 data-reveal="" id="services-title" class="mt-4 text-4xl text-ink sm:text-5xl lg:text-6xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1;letter-spacing:-0.04em;">
-              3D Product Visualization Services, <span class="text-[#C93708]">sorted by the problem you have</span>
+        <div class="sx-overview-head">
+          <div>
+            <p class="mb-5 text-xs font-semibold uppercase text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.18em;">Seven services · one model</p>
+            <h2 data-reveal="" id="overview-title" class="text-4xl text-ink sm:text-5xl lg:text-[3.5rem]" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.04em;">
+              Product CGI and Interactive 3D
             </h2>
           </div>
-          <p data-reveal="" class="max-w-md text-base leading-7 text-ink/70 lg:mt-8 lg:pt-1">
-            Start with what you need to show. Every service below has its own page, and every one is built on the same model.
+          <p data-reveal="" class="sx-overview-lead">
+            Start with what you need to show. From CAD-accurate stills and launch films to exploded views, AR viewers, configurators and product websites, every deliverable comes from one source model.
           </p>
         </div>
 
-        <div class="mt-8 md:mt-12">
-          <!-- 01: image left -->
-          <article data-reveal="" class="grid gap-10 py-12 md:py-16 lg:grid-cols-12 lg:items-center lg:gap-16">
-            <figure class="lg:col-span-7">
-              <div class="svc-show__thumb">
-                <img src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/showcase-precision.webp" alt="Photorealistic 3D product render built from a CAD master model" width="1376" height="768" loading="lazy" decoding="async">
-              </div>
-              <figcaption class="mt-3 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">CAD to 3D render</figcaption>
-            </figure>
-            <div class="lg:col-span-5">
-              <p class="text-xs font-semibold text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;">01</p>
-              <h3 class="mt-4 text-3xl text-ink sm:text-4xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.035em;">
-                <a href="services/3d-product-rendering" class="outline-none transition hover:text-brand focus-visible:ring-2 focus-visible:ring-[#C93708]" data-track="service_card_click" data-track-label="Service: 3D product rendering services">3D Product Rendering Services</a>
-              </h3>
-              <p class="mt-6 text-base leading-7 text-ink/70"><strong class="font-semibold text-ink">Launch imagery before the product exists.</strong> Studio-grade stills from CAD. Every colourway, angle and marketplace crop comes from one model.</p>
-              <ul class="mt-6 flex flex-wrap gap-2 sm:gap-2.5" aria-label="Includes"><li class="service-tag-box">Studio stills</li><li class="service-tag-box">From CAD</li><li class="service-tag-box">Colourways</li><li class="service-tag-box">Marketplace crops</li></ul>
-              <a href="services/3d-product-rendering" class="svc-cta mt-8" data-track="service_card_click" data-track-label="Service CTA: 3D product rendering services">
-                See 3D Product Rendering Services <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
-              </a>
+        <div class="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+          <a href="#svc-01" class="sx-grid-card group">
+            <div class="sx-grid-card__media">
+              <img src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/showcase-precision.webp" alt="3D Product Rendering Services" width="1376" height="768" loading="lazy" decoding="async">
+              <span class="sx-grid-card__overlay"><span class="sx-grid-card__desc">Launch imagery before the product exists. Studio-grade stills from CAD across every colourway, angle and marketplace crop.</span></span>
             </div>
-          </article>
-          <!-- 02: image right -->
-          <article data-reveal="" class="grid gap-10 py-12 md:py-16 lg:grid-cols-12 lg:items-center lg:gap-16 border-t border-ink/10 svc-row--flip">
-            <figure class="lg:col-span-7">
-              <div class="svc-show__thumb">
-                <video data-play-inview="" muted="" loop="" playsinline="" preload="none" poster="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/product-launch.webp" aria-label="Frame from a product launch film of a dark appliance"><source src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/videos/product-launch.webm" type="video/webm"></video>
-              </div>
-              <figcaption class="mt-3 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">Launch film</figcaption>
-            </figure>
-            <div class="lg:col-span-5">
-              <p class="text-xs font-semibold text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;">02</p>
-              <h3 class="mt-4 text-3xl text-ink sm:text-4xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.035em;">
-                <a href="services/product-animation" class="outline-none transition hover:text-brand focus-visible:ring-2 focus-visible:ring-[#C93708]" data-track="service_card_click" data-track-label="Service: 3D product animation services">3D Product Animation Services</a>
-              </h3>
-              <p class="mt-6 text-base leading-7 text-ink/70"><strong class="font-semibold text-ink">Show how it works, not just how it looks.</strong> Launch films and feature animations, cut from the same model as your stills.</p>
-              <ul class="mt-6 flex flex-wrap gap-2 sm:gap-2.5" aria-label="Includes"><li class="service-tag-box">Launch films</li><li class="service-tag-box">Feature animations</li><li class="service-tag-box">Same model as stills</li></ul>
-              <a href="services/product-animation" class="svc-cta mt-8" data-track="service_card_click" data-track-label="Service CTA: 3D product animation services">
-                See 3D product animation services <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
-              </a>
+            <h3 class="sx-grid-card__title"><span class="sx-grid-card__plus" aria-hidden="true">+</span> 3D Product Rendering</h3>
+          </a>
+
+          <a href="#svc-02" class="sx-grid-card group">
+            <div class="sx-grid-card__media">
+              <img src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/product-launch.webp" alt="3D Product Animation Services" width="800" height="450" loading="lazy" decoding="async">
+              <span class="sx-grid-card__overlay"><span class="sx-grid-card__desc">Show how it works, not just how it looks. Launch films and feature animations cut from the same model as your stills.</span></span>
             </div>
-          </article>
-          <!-- 03: image left -->
-          <article data-reveal="" class="grid gap-10 py-12 md:py-16 lg:grid-cols-12 lg:items-center lg:gap-16 border-t border-ink/10">
-            <figure class="lg:col-span-7">
-              <div class="svc-show__thumb">
-                <video data-play-inview="" muted="" loop="" playsinline="" preload="none" poster="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/exploded-cutaway.webp" aria-label="Exploded view of a product opened up to show its internal parts"><source src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/videos/exploded-cutaway.webm" type="video/webm"></video>
-              </div>
-              <figcaption class="mt-3 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">Cutaway from CAD</figcaption>
-            </figure>
-            <div class="lg:col-span-5">
-              <p class="text-xs font-semibold text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;">03</p>
-              <h3 class="mt-4 text-3xl text-ink sm:text-4xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.035em;">
-                <a href="services/product-animation" class="outline-none transition hover:text-brand focus-visible:ring-2 focus-visible:ring-[#C93708]" data-track="service_card_click" data-track-label="Service: Exploded view animation">Exploded View Animation</a>
-              </h3>
-              <p class="mt-6 text-base leading-7 text-ink/70"><strong class="font-semibold text-ink">Open the product up.</strong> Cutaways, assemblies and internals, built straight from CAD. For the features no camera can reach.</p>
-              <ul class="mt-6 flex flex-wrap gap-2 sm:gap-2.5" aria-label="Includes"><li class="service-tag-box">Cutaways</li><li class="service-tag-box">Assemblies</li><li class="service-tag-box">Internals</li><li class="service-tag-box">From CAD</li></ul>
-              <a href="services/product-animation" class="svc-cta mt-8" data-track="service_card_click" data-track-label="Service CTA: Exploded view animation">
-                See exploded view animation <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
-              </a>
+            <h3 class="sx-grid-card__title"><span class="sx-grid-card__plus" aria-hidden="true">+</span> 3D Product Animation</h3>
+          </a>
+
+          <a href="#svc-03" class="sx-grid-card group">
+            <div class="sx-grid-card__media">
+              <img src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/exploded-cutaway.webp" alt="Exploded View Animation" width="800" height="450" loading="lazy" decoding="async">
+              <span class="sx-grid-card__overlay"><span class="sx-grid-card__desc">Open the product up. Cutaways, assemblies and internals built straight from CAD for the features no camera can reach.</span></span>
             </div>
-          </article>
-          <!-- 04: image right -->
-          <article data-reveal="" class="grid gap-10 py-12 md:py-16 lg:grid-cols-12 lg:items-center lg:gap-16 border-t border-ink/10 svc-row--flip">
-            <figure class="lg:col-span-7">
-              <div class="svc-show__thumb">
-                <img src="assets/ar-vr/hero-poster.webp" alt="3D product viewer for a website, showing a coffee machine" width="760" height="433" loading="lazy" decoding="async">
-              </div>
-              <figcaption class="mt-3 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">3D product viewer for website</figcaption>
-            </figure>
-            <div class="lg:col-span-5">
-              <p class="text-xs font-semibold text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;">04</p>
-              <h3 class="mt-4 text-3xl text-ink sm:text-4xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.035em;">
-                <a href="services/ar-vr-experiences" class="outline-none transition hover:text-brand focus-visible:ring-2 focus-visible:ring-[#C93708]" data-track="service_card_click" data-track-label="Service: AR product visualization">AR Product Visualization</a>
-              </h3>
-              <p class="mt-6 text-base leading-7 text-ink/70"><strong class="font-semibold text-ink">Let the buyer place it.</strong> A 3D viewer and an AR view on the product page. Runs in the browser, built on lightweight glTF.</p>
-              <ul class="mt-6 flex flex-wrap gap-2 sm:gap-2.5" aria-label="Includes"><li class="service-tag-box">3D viewer</li><li class="service-tag-box">AR view</li><li class="service-tag-box">In the browser</li><li class="service-tag-box">glTF</li></ul>
-              <a href="services/ar-vr-experiences" class="svc-cta mt-8" data-track="service_card_click" data-track-label="Service CTA: AR product visualization">
-                See AR product visualization <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
-              </a>
+            <h3 class="sx-grid-card__title"><span class="sx-grid-card__plus" aria-hidden="true">+</span> Exploded View Animation</h3>
+          </a>
+
+          <a href="#svc-04" class="sx-grid-card group">
+            <div class="sx-grid-card__media">
+              <img src="assets/ar-vr/hero-poster.webp" alt="AR Product Visualization" width="760" height="433" loading="lazy" decoding="async">
+              <span class="sx-grid-card__overlay"><span class="sx-grid-card__desc">Let the buyer place it. A browser-ready 3D viewer and AR view on the product page, built on lightweight glTF.</span></span>
             </div>
-          </article>
-          <!-- 05: image left -->
-          <article data-reveal="" class="grid gap-10 py-12 md:py-16 lg:grid-cols-12 lg:items-center lg:gap-16 border-t border-ink/10">
-            <figure class="lg:col-span-7">
-              <div class="svc-show__thumb">
-                <img src="assets/ar-vr/sofa-navy.webp" alt="Demo sofa shown in navy, one of five configurable fabrics" width="1200" height="900" loading="lazy" decoding="async">
-              </div>
-              <figcaption class="mt-3 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">Demo model, not client work</figcaption>
-            </figure>
-            <div class="lg:col-span-5">
-              <p class="text-xs font-semibold text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;">05</p>
-              <h3 class="mt-4 text-3xl text-ink sm:text-4xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.035em;">
-                <a href="services/ar-vr-experiences" class="outline-none transition hover:text-brand focus-visible:ring-2 focus-visible:ring-[#C93708]" data-track="service_card_click" data-track-label="Service: 3D product configurator development">3D Product Configurator Development</a>
-              </h3>
-              <p class="mt-6 text-base leading-7 text-ink/70"><strong class="font-semibold text-ink">Let them build it.</strong> Colours, materials and options, live on the page. Real-time, in Three.js or Babylon.js, on the same model.</p>
-              <ul class="mt-6 flex flex-wrap gap-2 sm:gap-2.5" aria-label="Includes"><li class="service-tag-box">Colours</li><li class="service-tag-box">Materials</li><li class="service-tag-box">Options</li><li class="service-tag-box">Three.js</li><li class="service-tag-box">Babylon.js</li></ul>
-              <a href="services/ar-vr-experiences" class="svc-cta mt-8" data-track="service_card_click" data-track-label="Service CTA: 3D product configurator development">
-                See 3D configurator development <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
-              </a>
+            <h3 class="sx-grid-card__title"><span class="sx-grid-card__plus" aria-hidden="true">+</span> AR Product Visualization</h3>
+          </a>
+
+          <a href="#svc-05" class="sx-grid-card group">
+            <div class="sx-grid-card__media">
+              <img src="assets/ar-vr/sofa-navy.webp" alt="3D Product Configurator Development" width="1200" height="900" loading="lazy" decoding="async">
+              <span class="sx-grid-card__overlay"><span class="sx-grid-card__desc">Let them build it. Colours, materials and options live on the page in Three.js or Babylon.js on the same model.</span></span>
             </div>
-          </article>
-          <!-- 06: image right -->
-          <article data-reveal="" class="grid gap-10 py-12 md:py-16 lg:grid-cols-12 lg:items-center lg:gap-16 border-t border-ink/10 svc-row--flip">
-            <figure class="lg:col-span-7">
-              <div class="svc-show__thumb">
-                <img src="assets/web-design/screen-desktop.webp" alt="Super Major service page at desktop width" width="1280" height="800" loading="lazy" decoding="async">
-              </div>
-              <figcaption class="mt-3 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">WordPress · React · Next.js</figcaption>
-            </figure>
-            <div class="lg:col-span-5">
-              <p class="text-xs font-semibold text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;">06</p>
-              <h3 class="mt-4 text-3xl text-ink sm:text-4xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.035em;">
-                <a href="services/website-design" class="outline-none transition hover:text-brand focus-visible:ring-2 focus-visible:ring-[#C93708]" data-track="service_card_click" data-track-label="Service: Product websites">Product Websites</a>
-              </h3>
-              <p class="mt-6 text-base leading-7 text-ink/70"><strong class="font-semibold text-ink">The page that carries the 3D.</strong> 3D product rendering for ecommerce works when the page is built for it. WordPress for lighter builds, React and Next.js for heavier ones.</p>
-              <ul class="mt-6 flex flex-wrap gap-2 sm:gap-2.5" aria-label="Includes"><li class="service-tag-box">WordPress</li><li class="service-tag-box">React</li><li class="service-tag-box">Next.js</li><li class="service-tag-box">Ecommerce</li></ul>
-              <a href="services/website-design" class="svc-cta mt-8" data-track="service_card_click" data-track-label="Service CTA: Product websites">
-                See product website development <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
-              </a>
+            <h3 class="sx-grid-card__title"><span class="sx-grid-card__plus" aria-hidden="true">+</span> 3D Product Configurators</h3>
+          </a>
+
+          <a href="#svc-06" class="sx-grid-card group">
+            <div class="sx-grid-card__media">
+              <img src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/styleframe.webp" alt="Product Websites" width="1448" height="1086" loading="lazy" decoding="async">
+              <span class="sx-grid-card__overlay"><span class="sx-grid-card__desc">The page that carries the 3D. Built for speed in WordPress for lighter builds, or React and Next.js for heavier ones.</span></span>
             </div>
-          </article>
-          <!-- 07: image left -->
-          <article data-reveal="" class="grid gap-10 py-12 md:py-16 lg:grid-cols-12 lg:items-center lg:gap-16 border-t border-ink/10">
-            <figure class="lg:col-span-7">
-              <div class="svc-show__thumb">
-                <img src="assets/service-media/social-cutdowns.webp" alt="Marketing layouts for one coffee machine campaign" width="960" height="540" loading="lazy" decoding="async">
-              </div>
-              <figcaption class="mt-3 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">A person approves every frame</figcaption>
-            </figure>
-            <div class="lg:col-span-5">
-              <p class="text-xs font-semibold text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;">07</p>
-              <h3 class="mt-4 text-3xl text-ink sm:text-4xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-0.035em;">
-                <a href="services/generative-ai" class="outline-none transition hover:text-brand focus-visible:ring-2 focus-visible:ring-[#C93708]" data-track="service_card_click" data-track-label="Service: Gen AI product content">Gen AI Product Content</a>
-              </h3>
-              <p class="mt-6 text-base leading-7 text-ink/70"><strong class="font-semibold text-ink">AI moves the variants. People hold the geometry.</strong> Scenes, backgrounds and variants explored at speed, around a locked, CAD-accurate model. A person approves every frame.</p>
-              <ul class="mt-6 flex flex-wrap gap-2 sm:gap-2.5" aria-label="Includes"><li class="service-tag-box">Scenes</li><li class="service-tag-box">Backgrounds</li><li class="service-tag-box">Variants</li><li class="service-tag-box">Person-approved</li></ul>
-              <a href="services/generative-ai" class="svc-cta mt-8" data-track="service_card_click" data-track-label="Service CTA: Gen AI product content">
-                See Gen AI product content <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
-              </a>
+            <h3 class="sx-grid-card__title"><span class="sx-grid-card__plus" aria-hidden="true">+</span> Product Websites</h3>
+          </a>
+
+          <a href="#svc-07" class="sx-grid-card group">
+            <div class="sx-grid-card__media">
+              <img src="assets/service-media/social-cutdowns.webp" alt="Gen AI Product Content" width="960" height="540" loading="lazy" decoding="async">
+              <span class="sx-grid-card__overlay"><span class="sx-grid-card__desc">AI moves the variants. People hold the geometry. Scenes and backgrounds explored fast around a CAD-accurate model.</span></span>
             </div>
-          </article>
+            <h3 class="sx-grid-card__title"><span class="sx-grid-card__plus" aria-hidden="true">+</span> Gen AI Product Content</h3>
+          </a>
         </div>
 
-        <div data-reveal="" class="mt-10 flex flex-col items-start justify-between gap-6 border border-ink/10 bg-[#EDE8DF] p-7 sm:p-9 lg:flex-row lg:items-center">
-          <div>
-            <p class="text-xl font-semibold tracking-tight text-ink sm:text-2xl">Not sure which one you need?</p>
-            <p class="mt-2 text-base leading-7 text-ink/70">Send the product and the problem. We'll tell you which deliverable solves it.</p>
+        <div class="mt-16 border-t border-ink/10 pt-12 md:mt-20 md:pt-14">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <h3 class="text-2xl text-ink sm:text-3xl lg:whitespace-nowrap" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1.15;letter-spacing:-0.03em;">
+              Not sure which service fits your product?
+            </h3>
+            <a href="./#contact" data-track="cta_click" data-track-label="Overview: Send a Brief"
+              class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 self-start rounded-full bg-[#151210] px-8 py-3.5 text-sm font-semibold text-white outline-none transition hover:bg-[#C93708] focus-visible:ring-2 focus-visible:ring-[#C93708] focus-visible:ring-offset-2 focus-visible:ring-offset-cream lg:self-auto">
+              Send a Brief <iconify-icon icon="solar:arrow-right-up-linear" aria-hidden="true" style="font-size:1rem;"></iconify-icon>
+            </a>
           </div>
-          <a href="./#contact" data-track="cta_click" data-track-label="Services: Not sure, Send a Brief"
-            class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-[#C93708] px-7 py-3 text-sm font-semibold text-white outline-none transition hover:bg-brandLight focus-visible:ring-2 focus-visible:ring-[#C93708] focus-visible:ring-offset-2">
-            Send a Brief <iconify-icon icon="solar:arrow-right-up-linear" aria-hidden="true" style="font-size:1rem;"></iconify-icon>
-          </a>
+
+          <dl class="sx-stats">
+            <div>
+              <dd data-count-to="7">7</dd>
+              <dt>Services</dt>
+            </div>
+            <div>
+              <dd data-count-to="12">12</dd>
+              <dt>Clients</dt>
+            </div>
+            <div>
+              <dd data-count-to="40">40</dd>
+              <dt>Products</dt>
+            </div>
+            <div>
+              <dd data-count-to="40">40K</dd>
+              <dt>Total Growth</dt>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <!-- ================= 03 PROOF (category tabs + swipeable rail) ================= -->
+    <!-- ================= 03 TRUSTED BY LEADING TEAMS (light marquee cards) ================= -->
+    <section id="trusted-teams" data-nav-theme="light" class="sx-trust" aria-label="Trusted by leading teams">
+      <div class="mx-auto max-w-[80rem] px-6 md:px-8">
+        <div class="sx-trust__inner">
+          <p class="sx-trust__label">Trusted by leading teams</p>
+          <div class="sx-trust__marquee marquee-wrap">
+            <div class="marquee-track">
+              <div class="sx-trust__group">
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+                  Mitsuba India
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18"/></svg>
+                  Ruvira Offshore
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><path d="M9 3v18M3 9h18"/></svg>
+                  Automotive
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2"/></svg>
+                  Appliances
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 17l6-6 4 4 6-6"/></svg>
+                  Industrial
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  D2C Brands
+                </span>
+              </div>
+              <div class="sx-trust__group" aria-hidden="true">
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+                  Mitsuba India
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18"/></svg>
+                  Ruvira Offshore
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18"/><path d="M9 3v18M3 9h18"/></svg>
+                  Automotive
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2"/></svg>
+                  Appliances
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17l6-6 4 4 6-6"/></svg>
+                  Industrial
+                </span>
+                <span class="sx-trust__logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  D2C Brands
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04 PROOF (swipeable rail) ================= -->
     <section id="proof" data-nav-theme="dark" class="overflow-hidden border-t border-white/10 bg-[#110E0C] py-20 text-white md:py-32 lg:py-36" aria-labelledby="proof-title">
       <div class="mx-auto max-w-[80rem] px-6 md:px-8">
         <div class="flex flex-col justify-between gap-6 border-b border-white/10 pb-10 lg:flex-row lg:items-start">
@@ -412,7 +408,7 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
             <img src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/appliances.webp" alt="Studio render of an appliance motor" width="800" height="447" loading="lazy" decoding="async">
             <div class="svc-card__shade"></div>
             <div class="svc-card__body">
-              <h3 class="svc-card__title">Electronics &amp; appliances<span class="svc-card__meta">Priority 1 sector · appliance motor, studio still</span></h3>
+              <h3 class="svc-card__title">Electronics &amp; appliances<span class="svc-card__meta">Appliance motor, studio still</span></h3>
               <a href="services/3d-product-rendering" class="svc-card__link" data-track="portfolio_click" data-track-label="Proof 06: Electronics & appliances">View service <iconify-icon icon="lucide:plus" aria-hidden="true"></iconify-icon></a>
             </div>
           </article>
@@ -420,15 +416,15 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
             <div class="svc-strip" aria-hidden="true"><img src="assets/ar-vr/sofa-champagne.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><img src="assets/ar-vr/sofa-navy.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><img src="assets/ar-vr/sofa-gray.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><img src="assets/ar-vr/sofa-black.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"><img src="assets/ar-vr/sofa-pale-pink.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"></div>
             <div class="svc-card__shade"></div>
             <div class="svc-card__body">
-              <h3 class="svc-card__title">Footwear &amp; D2C<span class="svc-card__meta">Priority 2 sector · colourway variants from one model (demo)</span></h3>
-              <a href="services/ar-vr-experiences" class="svc-card__link" data-track="portfolio_click" data-track-label="Proof 07: Footwear & D2C">View service <iconify-icon icon="lucide:plus" aria-hidden="true"></iconify-icon></a>
+              <h3 class="svc-card__title">Furniture &amp; D2C<span class="svc-card__meta">Five fabrics from one model (demo, not client work)</span></h3>
+              <a href="services/ar-vr-experiences" class="svc-card__link" data-track="portfolio_click" data-track-label="Proof 07: Furniture & D2C">View service <iconify-icon icon="lucide:plus" aria-hidden="true"></iconify-icon></a>
             </div>
           </article>
           <article class="svc-card" data-cat="slot-08">
             <video data-play-inview="" muted="" loop="" playsinline="" preload="none" poster="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/work/mitsuba/Starter%20Motor-poster.webp" aria-label="Mitsuba starter motor component animation"><source src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/work/mitsuba/Starter%20Motor.webm" type="video/webm"></video>
             <div class="svc-card__shade"></div>
             <div class="svc-card__body">
-              <h3 class="svc-card__title">Industrial<span class="svc-card__meta">Priority 3 sector · Mitsuba India component animation</span></h3>
+              <h3 class="svc-card__title">Industrial<span class="svc-card__meta">Case study · Mitsuba India component animation</span></h3>
               <a href="works/mitsuba-component-visualization" class="svc-card__link" data-track="portfolio_click" data-track-label="Proof 08: Industrial">View case study <iconify-icon icon="lucide:plus" aria-hidden="true"></iconify-icon></a>
             </div>
           </article>
@@ -436,51 +432,47 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
       </div>
     </section>
 
-    <!-- ================= 04 PIPELINE ================= -->
-    <section id="pipeline" data-nav-theme="light" class="bg-[#EDE8DF] py-20 text-ink md:py-32 lg:py-36" aria-labelledby="pipeline-title">
+    <!-- ================= 05 ONE MODEL (four-stage card grid) ================= -->
+    <section id="pipeline" data-nav-theme="light" class="sx-story" aria-labelledby="pipeline-title">
       <div class="mx-auto max-w-[80rem] px-6 md:px-8">
-        <div class="flex flex-col justify-between gap-6 border-b border-ink/10 pb-10 lg:flex-row lg:items-start">
+        <div class="sx-story__head">
           <div class="max-w-3xl">
-            <p class="text-xs font-semibold uppercase text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.18em;">How one model ships</p>
-            <h2 data-reveal="" id="pipeline-title" class="mt-4 text-4xl text-ink sm:text-5xl lg:text-6xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1;letter-spacing:-0.04em;">
-              One 3D model for render, video and AR
-            </h2>
+            <p class="sx-story__eyebrow">How one model ships</p>
+            <h2 data-reveal="" id="pipeline-title" class="mt-4 text-4xl text-ink sm:text-5xl lg:text-6xl" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1;letter-spacing:-0.04em;">One 3D model for render, video and AR</h2>
           </div>
-          <p data-reveal="" class="max-w-md text-base leading-7 text-ink/70 lg:mt-8 lg:pt-1">
-            Most studios rebuild the product for every medium. We build it once, then cut it four ways.
-          </p>
+          <p data-reveal="" class="sx-story__lede">Most studios rebuild the product for every medium. We build it once, then cut it four ways.</p>
         </div>
 
-        <ol class="mt-14 grid gap-8 sm:grid-cols-2 md:mt-20 lg:grid-cols-4" aria-label="Four stages from CAD to every deliverable">
-          <li data-reveal="" class="border-t border-ink/15 pt-8">
-            <p class="text-5xl font-semibold text-[#C93708]" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1;">01</p>
-            <h3 class="mt-6 text-2xl font-semibold tracking-tight">Model</h3>
-            <p class="mt-3 text-base leading-7 text-ink/70">CAD or reference in, clean geometry out. Photorealistic product rendering from CAD files starts here. Textures and materials in Substance 3D.</p>
-            <p class="mt-5 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">CAD · Substance 3D</p>
+        <ol class="sx-grid" aria-label="Four stages from CAD to every deliverable">
+          <li class="sx-tile" data-reveal="" tabindex="0">
+            <img class="sx-tile__crop" src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/animatic.webp" alt="Untextured 3D model of the demo espresso machine, built from CAD" width="1536" height="1024" loading="lazy" decoding="async">
+            <div class="sx-tile__meta">
+              <div><h3 class="sx-tile__title">Model</h3><p class="sx-tile__sub">CAD or reference in, clean geometry out. Photorealistic product rendering from CAD files starts here. Textures and materials in Substance 3D.</p></div>
+            </div>
           </li>
-          <li data-reveal="" class="border-t border-ink/15 pt-8">
-            <p class="text-5xl font-semibold text-[#C93708]" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1;">02</p>
-            <h3 class="mt-6 text-2xl font-semibold tracking-tight">Master</h3>
-            <p class="mt-3 text-base leading-7 text-ink/70">One hero asset, built once, with levels of detail for broadcast-quality render, web viewer and mobile AR.</p>
-            <p class="mt-5 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">Levels of detail</p>
+          <li class="sx-tile" data-reveal="" tabindex="0">
+            <img src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/styleframe.webp" alt="Super Major demo espresso machine, final CGI render" width="1448" height="1086" loading="lazy" decoding="async">
+            <div class="sx-tile__meta">
+              <div><h3 class="sx-tile__title">Master</h3><p class="sx-tile__sub">One hero asset, built once, with levels of detail for broadcast-quality render, web viewer and mobile AR.</p></div>
+            </div>
           </li>
-          <li data-reveal="" class="border-t border-ink/15 pt-8">
-            <p class="text-5xl font-semibold text-[#C93708]" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1;">03</p>
-            <h3 class="mt-6 text-2xl font-semibold tracking-tight">Shoot</h3>
-            <p class="mt-3 text-base leading-7 text-ink/70">Stills and film, rendered and finished in Blender and After Effects.</p>
-            <p class="mt-5 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">Blender · After Effects</p>
+          <li class="sx-tile" data-reveal="" tabindex="0">
+            <video data-play-inview="" muted="" loop="" playsinline="" preload="none" poster="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/product-launch.webp" aria-label="Product launch film of a dark appliance"><source src="https://pub-29fbff6525d84c4e95d4f3f6b0461ca5.r2.dev/videos/product-launch.webm" type="video/webm"></video>
+            <div class="sx-tile__meta">
+              <div><h3 class="sx-tile__title">Shoot</h3><p class="sx-tile__sub">Stills and film, rendered and finished in Blender and After Effects.</p></div>
+            </div>
           </li>
-          <li data-reveal="" class="border-t border-ink/15 pt-8">
-            <p class="text-5xl font-semibold text-[#C93708]" style="font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 125;font-stretch:125%;font-weight:600;line-height:1;">04</p>
-            <h3 class="mt-6 text-2xl font-semibold tracking-tight">Ship</h3>
-            <p class="mt-3 text-base leading-7 text-ink/70">glTF and FBX out to the web viewer, the AR view and the configurator. Same model, no rebuild.</p>
-            <p class="mt-5 text-[10px] font-semibold uppercase text-ink/60" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.14em;">glTF · FBX</p>
+          <li class="sx-tile" data-reveal="" tabindex="0">
+            <img src="assets/ar-vr/sofa-navy.webp" alt="Demo sofa in a 3D configurator, one of five fabrics" width="1200" height="900" loading="lazy" decoding="async">
+            <div class="sx-tile__meta">
+              <div><h3 class="sx-tile__title">Ship</h3><p class="sx-tile__sub">glTF and FBX out to the web viewer, the AR view and the configurator. Same model, no rebuild.</p></div>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- ================= 05 FAQ ================= -->
+    <!-- ================= 06 FAQ ================= -->
     <section id="faq" data-nav-theme="light" class="border-t border-ink/10 bg-cream py-20 text-ink md:py-32 lg:py-36" aria-labelledby="faq-title">
       <div class="mx-auto max-w-[80rem] px-6 md:px-8">
         <p class="mb-5 text-xs font-semibold uppercase text-[#C93708]" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;letter-spacing:0.18em;">Questions</p>
@@ -546,9 +538,8 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
       </div>
     </section>
 
-    <!-- ================= 06 CLOSING CTA ================= -->
+    <!-- ================= 07 CLOSING CTA ================= -->
     <section id="closing-cta" data-nav-theme="dark" class="relative overflow-hidden bg-[#110E0C] py-20 text-white md:py-32 lg:py-36" aria-labelledby="cta-title">
-      <div class="pointer-events-none absolute -top-40 left-1/2 h-[500px] w-[900px] -translate-x-1/2 rounded-full bg-brand/10 blur-[160px]" aria-hidden="true"></div>
       <div class="relative z-10 mx-auto max-w-[80rem] px-6 md:px-8">
         <div class="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
           <div>
@@ -604,7 +595,7 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
   <script defer src="assets/js/page-nav-patch.js?v=4"></script>
   <script defer src="assets/js/page-veil.js"></script>
   <script defer src="assets/js/hero-video.js"></script>
-  <script defer src="assets/js/page-services.js?v=5"></script>
+  <script defer src="assets/js/page-services.js?v=13"></script>
 </body>
 
 </html>

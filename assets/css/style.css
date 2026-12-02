@@ -4337,14 +4337,13 @@ body {
 
 /* Services hero headline: rows fixed to the product-animation headline height at every breakpoint, so both banners
    are the same height; the font shrinks only where the first line would not fit. */
-.svc-page main h1.svc-hero-h1 { font-size: 1.875rem !important; line-height: 1.875rem !important; }
-@media (min-width: 640px) { .svc-page main h1.svc-hero-h1 { font-size: min(2.5rem, calc((100vw - 3rem) / 14.6)) !important; line-height: 2.5rem !important; } }
-@media (min-width: 768px) { .svc-page main h1.svc-hero-h1 { font-size: calc((100vw - 4rem) / 14.6) !important; line-height: 4.5rem !important; } }
-@media (min-width: 1024px) { .svc-page main h1.svc-hero-h1 { font-size: min(5.25rem, calc((100vw - 4rem) / 14.6)) !important; line-height: 5.25rem !important; } }
+.svc-page main h1.svc-hero-h1 { font-size: clamp(1.85rem, 3.6vw, 3.25rem) !important; line-height: 1.08 !important; }
 
 /* Services hero sizes itself like the product-animation hero (min-height + inner padding).
    !important: the shared .site-page section padding rule is more specific than utilities. */
 .svc-page main > #service-hero { padding-block: 0 !important; }
+.svc-page main > #services-overview { padding-block: clamp(5rem, 9vw, 8rem) !important; }
+@media (min-width: 1024px) { .svc-page main > #service-hero { min-height: max(58vh, 604px); } }
 
 /* Services proof controls: on phones the arrows sit on the right above the tabs, and the tabs stay on one
    row that scrolls sideways; from 1024px the tabs and arrows share one row. */
