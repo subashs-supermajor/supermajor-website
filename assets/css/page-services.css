@@ -289,3 +289,13 @@
 }
 
 .svc-page .footer-pinned-wrapper { border-top: 0; }
+
+/* Proof gallery on phones: smaller titles and a deeper shade so white text stays readable on light renders */
+@media (max-width: 767px) {
+  .svc-card { aspect-ratio: 4 / 5; }
+  .svc-card__shade { height: 75%; background: linear-gradient(to top, rgba(0, 0, 0, .92) 0%, rgba(0, 0, 0, .7) 45%, rgba(0, 0, 0, 0) 100%); }
+  .svc-card__body { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: .5rem; padding: 1rem 1.1rem; }
+  .site-page main .svc-card__title { font-size: 1.05rem !important; line-height: 1.2; letter-spacing: -.01em; color: #fff; text-shadow: 0 1px 12px rgba(0, 0, 0, .45); }
+  .svc-card__meta { margin-top: .35rem; font-family: var(--font-body); font-weight: 400; font-stretch: normal; font-size: .75rem; letter-spacing: 0; color: rgba(255, 255, 255, .85); }
+  .svc-card__link { min-height: 2.25rem; font-size: .8125rem; color: #fff; }
+}
