@@ -100,8 +100,8 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
 
   <link rel="stylesheet" href="../assets/css/tailwind.min.css?v=24">
   <link rel="stylesheet" href="../assets/css/style.min.css?v=92">
-  <link rel="stylesheet" href="../assets/css/page-3d-animation.css?v=4">
-  <link rel="stylesheet" href="../assets/css/page-3d-rendering.css?v=37">
+  <link rel="stylesheet" href="../assets/css/page-3d-animation.css?v=5">
+  <link rel="stylesheet" href="../assets/css/page-3d-rendering.css?v=39">
 
   <script defer src="../assets/js/vendor/iconify-icon.min.js"></script>
   <script defer src="../assets/js/vendor/gsap.min.js"></script>
@@ -239,7 +239,7 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
             <p class="pa-eyebrow">Colourways</p>
             <h2 data-reveal="" id="colourways-title" class="pa-h2">One model.<br><em>Every colourway.</em></h2>
           </div>
-          <p data-reveal="" class="pa-lede">Pick a swatch. Same model, same camera, same light. Only the material changes, so a whole range stays consistent.</p>
+          <p data-reveal="" class="pa-lede">Turn the sofa. Pick a swatch. One 3D model, every material, so a whole range stays consistent.</p>
         </div>
 
         <div class="rd-config" data-rd-config="">
@@ -249,17 +249,18 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
             <img src="../assets/ar-vr/sofa-gray.webp" alt="Sofa rendered in grey velvet" width="1200" height="900" loading="lazy" decoding="async">
             <img src="../assets/ar-vr/sofa-black.webp" alt="Sofa rendered in black velvet" width="1200" height="900" loading="lazy" decoding="async">
             <img src="../assets/ar-vr/sofa-pale-pink.webp" alt="Sofa rendered in pale pink velvet" width="1200" height="900" loading="lazy" decoding="async">
+            <p class="rd-config__hint" data-rd-hint=""><iconify-icon icon="solar:round-transfer-horizontal-linear" aria-hidden="true"></iconify-icon><span>Drag to turn it</span></p>
           </div>
 
           <div>
             <p class="rd-config__label">Colourway</p>
             <p class="rd-config__name" data-rd-name="" aria-live="polite">Champagne</p>
             <div class="rd-swatches" role="radiogroup" aria-label="Sofa colourway">
-              <button type="button" class="rd-swatch" role="radio" aria-checked="true" data-rd-swatch="0" data-name="Champagne" style="--c:#D8C3A1"><span class="pa-sr">Champagne</span></button>
-              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="1" data-name="Navy" style="--c:#1E3577"><span class="pa-sr">Navy</span></button>
-              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="2" data-name="Grey" style="--c:#8B8B8B"><span class="pa-sr">Grey</span></button>
-              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="3" data-name="Black" style="--c:#1D1C1B"><span class="pa-sr">Black</span></button>
-              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="4" data-name="Pale pink" style="--c:#E9C6C3"><span class="pa-sr">Pale pink</span></button>
+              <button type="button" class="rd-swatch" role="radio" aria-checked="true" data-rd-swatch="0" data-name="Champagne" data-variant="Champagne" style="--c:#D8C3A1"><span class="pa-sr">Champagne</span></button>
+              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="1" data-name="Navy" data-variant="Navy" style="--c:#1E3577"><span class="pa-sr">Navy</span></button>
+              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="2" data-name="Grey" data-variant="Gray" style="--c:#8B8B8B"><span class="pa-sr">Grey</span></button>
+              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="3" data-name="Black" data-variant="Black" style="--c:#1D1C1B"><span class="pa-sr">Black</span></button>
+              <button type="button" class="rd-swatch" role="radio" aria-checked="false" tabindex="-1" data-rd-swatch="4" data-name="Pale pink" data-variant="Pale Pink" style="--c:#E9C6C3"><span class="pa-sr">Pale pink</span></button>
             </div>
             <dl class="rd-facts">
               <div><dt>Models built</dt><dd>1</dd></div>
@@ -363,6 +364,46 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
           <p>Not sure which fits? Send the product and where the images will live.</p>
           <a href="#closing-cta" class="pa-btn pa-btn--primary magnetic" data-rd-request="Advice: render or shoot?" data-track="cta_click" data-track-label="Render or shoot: Ask which fits">Ask which fits <iconify-icon icon="solar:arrow-right-up-linear" aria-hidden="true"></iconify-icon></a>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= 04b WHERE IT IS USED: five channels, one source model ================= -->
+    <section id="uses" data-nav-theme="light" class="pa-sand" aria-labelledby="uses-title">
+      <div class="mx-auto max-w-[80rem] px-6 md:px-8">
+        <div class="pa-head">
+          <div>
+            <p class="pa-eyebrow">Where it is used</p>
+            <h2 data-reveal="" id="uses-title" class="pa-h2">One render.<br><em>Five places it works.</em></h2>
+          </div>
+          <p data-reveal="" class="pa-lede">We render once, then crop and size it for every place your buyer sees it.</p>
+        </div>
+        <ul class="pa-uses">
+          <li class="pa-use" data-reveal="">
+            <img src="../assets/service-media/appliances.webp" alt="Range of appliances rendered under one consistent light" width="800" height="447" loading="lazy" decoding="async">
+            <span class="pa-use__tag">1:1 · White background</span>
+            <div class="pa-use__body"><span class="pa-use__num">01</span><h3>Product pages</h3><p>Clean, consistent images on every listing and marketplace.</p></div>
+          </li>
+          <li class="pa-use" data-reveal="">
+            <img src="../assets/service-media/hero-look.webp" alt="Stainless espresso machine rendered in a studio finish" width="520" height="390" loading="lazy" decoding="async">
+            <span class="pa-use__tag">Every finish</span>
+            <div class="pa-use__body"><span class="pa-use__num">02</span><h3>Colourways and variants</h3><p>Every colour and material, without another sample.</p></div>
+          </li>
+          <li class="pa-use" data-reveal="">
+            <img src="../assets/service-media/furniture-home.webp" alt="Furniture rendered inside a home interior" width="800" height="447" loading="lazy" decoding="async">
+            <span class="pa-use__tag">Scene · 16:9</span>
+            <div class="pa-use__body"><span class="pa-use__num">03</span><h3>Lifestyle and campaigns</h3><p>Your product in the room, light and mood you choose.</p></div>
+          </li>
+          <li class="pa-use" data-reveal="">
+            <img src="../assets/service-media/hero-ring.webp" alt="Close-up render of a ring, detailed enough for print" width="800" height="800" loading="lazy" decoding="async">
+            <span class="pa-use__tag">High resolution</span>
+            <div class="pa-use__body"><span class="pa-use__num">04</span><h3>Catalogues and print</h3><p>Print-ready images for brochures and trade stands.</p></div>
+          </li>
+          <li class="pa-use" data-reveal="">
+            <img src="../assets/service-media/hero-campaign.webp" alt="One render cut into campaign formats for social and ads" width="620" height="349" loading="lazy" decoding="async">
+            <span class="pa-use__tag">9:16 · 1:1 · 4:5</span>
+            <div class="pa-use__body"><span class="pa-use__num">05</span><h3>Ads and social</h3><p>Every crop for every feed, from one render.</p></div>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -583,7 +624,7 @@ w.addEventListener('load',function(){if('requestIdleCallback' in w){requestIdleC
   <script defer src="../assets/js/main.min.js?v=53"></script>
   <script defer src="../assets/js/page-nav-patch.js?v=4"></script>
   <script defer src="../assets/js/page-veil.js"></script>
-  <script defer src="../assets/js/page-3d-rendering.js?v=38"></script>
+  <script defer src="../assets/js/page-3d-rendering.js?v=41"></script>
 </body>
 
 </html>

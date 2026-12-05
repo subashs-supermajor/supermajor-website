@@ -132,9 +132,11 @@
     var swatches = all('[data-rd-swatch]', config);
     var nameEl = config.querySelector('[data-rd-name]');
     var indexEl = config.querySelector('[data-rd-index]');
-    var current = 0, cycle = null, touched = false;
+    var current = 0, cycle = null, touched = false, mv = null;
+    var stage = config.querySelector('.rd-config__stage');
     var pick = function (i, focus) {
       current = i;
+      if (mv) mv.variantName = swatches[i].getAttribute('data-variant');
       shots.forEach(function (img, k) { img.classList.toggle('is-on', k === i); });
       swatches.forEach(function (s, k) {
         s.setAttribute('aria-checked', String(k === i));
@@ -145,6 +147,49 @@
       if (focus) swatches[i].focus();
     };
     var stop = function () { touched = true; clearInterval(cycle); };
+
+    // 3D model: loaded only when the section comes near, laid over the stills once it is ready
+    var build3d = function () {
+      if (!window.customElements.get('model-viewer') && !document.querySelector('script[data-mv]')) {
+        var sc = document.createElement('script');
+        sc.type = 'module';
+        sc.src = '../assets/js/vendor/model-viewer.min.js';
+        sc.setAttribute('data-mv', '');
+        document.head.appendChild(sc);
+      }
+      mv = document.createElement('model-viewer');
+      mv.setAttribute('src', '../assets/ar-vr/glam-velvet-sofa.glb');
+      mv.setAttribute('alt', '3D sofa model. Drag to turn it; the swatches change its fabric.');
+      mv.setAttribute('camera-controls', '');
+      mv.setAttribute('disable-zoom', '');
+      mv.setAttribute('disable-pan', '');
+      mv.setAttribute('touch-action', 'pan-y');
+      mv.setAttribute('camera-orbit', '-28deg 76deg auto');
+      mv.setAttribute('environment-image', 'neutral');
+      mv.setAttribute('shadow-intensity', '1');
+      mv.setAttribute('shadow-softness', '.8');
+      mv.setAttribute('interaction-prompt', 'none');
+      mv.setAttribute('variant-name', swatches[current].getAttribute('data-variant'));
+      mv.addEventListener('load', function () {
+        mv.variantName = swatches[current].getAttribute('data-variant');
+        stage.classList.add('is-3d');
+      }, { once: true });
+      mv.addEventListener('error', function () { mv.remove(); mv = null; });
+      mv.addEventListener('pointerdown', function () {
+        stop();
+        stage.classList.add('is-touched');
+        track('colourway_rotate', 'sofa');
+      }, { once: true });
+      stage.appendChild(mv);
+    };
+    if (stage && 'IntersectionObserver' in window) {
+      var mvIO = new IntersectionObserver(function (entries) {
+        if (!entries[0].isIntersecting) return;
+        mvIO.disconnect();
+        build3d();
+      }, { rootMargin: '400px 0px' });
+      mvIO.observe(stage);
+    }
     swatches.forEach(function (s, i) {
       s.addEventListener('click', function () { stop(); pick(i); track('colourway_pick', s.getAttribute('data-name')); });
       s.addEventListener('keydown', function (e) {
@@ -158,7 +203,7 @@
     if (!reduce) {
       onView(config, function (inView) {
         clearInterval(cycle);
-        if (inView && !touched) cycle = setInterval(function () { if (!document.hidden) pick((current + 1) % shots.length); }, 2200);
+        if (inView && !touched) cycle = setInterval(function () { if (!document.hidden) pick((current + 1) % shots.length); }, 2500);
       }, { threshold: 0.45 });
     }
   }
