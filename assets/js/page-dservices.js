@@ -394,4 +394,39 @@
     var onChange = function () { hide(); peek.classList.remove('is-follow'); peek.style.transform = ''; if (peek.parentElement !== home) home.appendChild(peek); };
     if (wide.addEventListener) wide.addEventListener('change', onChange); else if (wide.addListener) wide.addListener(onChange);
   });
+
+  // ---------- Quick brief: services picked in the dropdown become the email subject and body ----------
+  all('[data-dsv-pick]').forEach(function (box) {
+    var dd = box.querySelector('[data-pick-dd]');
+    var btn = box.querySelector('[data-pick-btn]');
+    var menu = box.querySelector('[data-pick-menu]');
+    var val = box.querySelector('[data-pick-val]');
+    var boxes = all('input[type="checkbox"]', menu);
+    var go = box.querySelector('[data-pick-go]');
+    var label = box.querySelector('[data-pick-label]');
+    var note = box.querySelector('[data-pick-note]');
+    var base = 'mailto:business@supermajor.in';
+
+    function setOpen(open) {
+      menu.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function update() {
+      var picked = boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; });
+      var subject = picked.length ? 'Project enquiry: ' + picked.join(', ') : 'Project enquiry';
+      var body = 'Hi Super Major,\n\nWe need: ' + picked.join(', ') + '\nProduct:\nWhere it will be used:\nTimeline:\n\nThanks,';
+      go.href = base + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      go.classList.toggle('is-ready', picked.length > 0);
+      btn.classList.toggle('has-value', picked.length > 0);
+      val.textContent = picked.length ? picked.join(', ') : 'Select services';
+      label.textContent = picked.length ? 'Send brief · ' + picked.length + ' picked' : 'Send a brief';
+      note.textContent = picked.length ? 'Opens your email with this filled in.' : 'Pick one or more, then send.';
+    }
+    btn.addEventListener('click', function () { setOpen(menu.hidden); });
+    boxes.forEach(function (b) { b.addEventListener('change', update); });
+    document.addEventListener('pointerdown', function (e) { if (!menu.hidden && !dd.contains(e.target)) setOpen(false); });
+    box.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setOpen(false); btn.focus(); } });
+    dd.addEventListener('focusout', function (e) { if (!menu.hidden && e.relatedTarget && !dd.contains(e.relatedTarget)) setOpen(false); });
+    update();
+  });
 })();
